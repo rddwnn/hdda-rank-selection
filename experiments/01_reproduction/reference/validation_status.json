@@ -1,0 +1,15 @@
+{
+  "paper_protocol_verified": true,
+  "reference_parity": true,
+  "gaussian_reproduction_reviewed": true,
+  "reason": "Gram solver checked on all R fixtures. Historical Gaussian review used direct SVD.",
+  "reference_fixture": "experiments/01_reproduction/reference/author2024.json",
+  "fixture_sha256": "81ce7d7c2277185842b0679348ea74ac0f36b01ccb8b3f675ef69e812be5485f",
+  "reference_comparison": "experiments/01_reproduction/reference/author_parity.json",
+  "implementation_sha256": {
+    "src/gabriel_rank/methods/author2024.py": "f7dfe54dd7c5054dd02dfb09973d18fb93b7a21461e856bd4178ec3e0a0e9797",
+    "src/gabriel_rank/methods/wmax.py": "e4928d7c2f4b640328c52bdd4a8fe9051130fafbca761a81888d614ea5da9063",
+    "src/gabriel_rank/methods/gabriel.py": "28fdf101a3a2a3f88c626bd247d5b2efd321ae26c95718e81fa5d726e34ede00"
+  },
+  "gaussian_review": "experiments/01_reproduction/reference/gaussian_review.json"
+}

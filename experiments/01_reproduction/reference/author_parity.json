@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "authors_K_20x5",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 3.3306690738754696e-15,
+      "max_press_error": 2.220446049250313e-16,
+      "max_rank": 3,
+      "wmax": 1,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "authors_K_20x5",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 8.482103908136196e-14,
+      "max_press_error": 6.661338147750939e-16,
+      "max_rank": 3,
+      "wmax": 1,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "fixed_tall_8x5",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 9.547918011776346e-15,
+      "max_press_error": 1.7763568394002505e-15,
+      "max_rank": 4,
+      "wmax": 1,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "fixed_tall_8x5",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 2.7977620220553945e-14,
+      "max_press_error": 3.552713678800501e-15,
+      "max_rank": 4,
+      "wmax": 1,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "fixed_wide_5x8",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 6.661338147750939e-15,
+      "max_press_error": 5.551115123125783e-16,
+      "max_rank": 4,
+      "wmax": 0,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "fixed_wide_5x8",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 9.769962616701378e-14,
+      "max_press_error": 4.1744385725905886e-14,
+      "max_rank": 4,
+      "wmax": 0,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "square_6x6",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 4.933609076829271e-12,
+      "max_press_error": 3.712308238590367e-16,
+      "max_rank": 5,
+      "wmax": 4,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "square_6x6",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 4.9215076458608564e-12,
+      "max_press_error": 7.144979052853273e-14,
+      "max_rank": 5,
+      "wmax": 4,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "near_rank2_10x5",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 2.4424906541753444e-15,
+      "max_press_error": 5.551115123125783e-17,
+      "max_rank": 2,
+      "wmax": 2,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "near_rank2_10x5",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 6.638123384306027e-10,
+      "max_press_error": 4.3337555766242986e-13,
+      "max_rank": 4,
+      "wmax": 2,
+      "w_magnitude_excluded_components": []
+    },
+    {
+      "case": "rank2_10x5",
+      "method": "gabriel",
+      "status": "matched",
+      "max_prediction_error": 1.1324274851176597e-14,
+      "max_press_error": 2.220446049250313e-16,
+      "max_rank": 2,
+      "wmax": 2,
+      "w_magnitude_excluded_components": [
+        2
+      ]
+    },
+    {
+      "case": "rank2_10x5",
+      "method": "gabriel_regularised",
+      "status": "matched",
+      "max_prediction_error": 4.9960036108132044e-15,
+      "max_press_error": 2.220446049250313e-16,
+      "max_rank": 2,
+      "wmax": 2,
+      "w_magnitude_excluded_components": []
+    }
+  ],
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "fixture_sha256": "81ce7d7c2277185842b0679348ea74ac0f36b01ccb8b3f675ef69e812be5485f",
+  "provenance": {
+    "acquisition": "Author R code via ResearchGate web-text extraction",
+    "instrumentation": "Prediction capture only; no estimator or criterion changes",
+    "R_version": "R version 4.5.3 (2026-03-11)",
+    "packages": {
+      "MASS": "7.3.66",
+      "corpcor": "1.6.10",
+      "Matrix": "1.7.6"
+    },
+    "source_files": {
+      "gabriel": "2024GabrielFunction.R",
+      "gabriel_regularised": "2024GabrielRegularisedFunction.R"
+    },
+    "source_sha256": {
+      "GabrielRegularised": "2e0b202175303836e4234e8aeeca0ea61e5421d8e335d84f5d175b34885b39f2",
+      "Gabriel": "3cfd89889145315fbcbd154057b6dbc76c18b5cbc99dae4798bf2ee5feb1a714"
+    }
+  },
+  "w_roundoff_policy": "Magnitude excluded only for PRESS <= 100*eps*max(PRESS); all significance decisions, W counts and Wmax must match"
+}

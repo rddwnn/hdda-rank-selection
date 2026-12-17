@@ -1,0 +1,32 @@
+[
+  {
+    "method": "GabrielRegularised",
+    "publication_url": "https://www.researchgate.net/publication/381430711",
+    "download_url": "https://www.researchgate.net/profile/Sergio-Arciniegas-Alarcon/publication/381430711_Cross-validation_to_select_the_optimum_rank_for_a_reduced-rank_approximation_to_multivariate_data_R_function_for_GabrielRegularised_method/data/666d0c3585a4ee7261c58e16/2024GabrielRegularisedFunction.R",
+    "file": "experiments/01_reproduction/reference/author_code/2024GabrielRegularisedFunction.R",
+    "sha256": "2e0b202175303836e4234e8aeeca0ea61e5421d8e335d84f5d175b34885b39f2",
+    "bytes": 8429,
+    "acquisition": "ResearchGate text/plain via web extraction; line labels removed, LF normalized; not a byte-for-byte raw HTTP download",
+    "accessed": "2026-11-06"
+  },
+  {
+    "method": "Gabriel",
+    "publication_url": "https://www.researchgate.net/publication/381430712",
+    "download_url": "https://www.researchgate.net/profile/Sergio-Arciniegas-Alarcon/publication/381430712_Cross-validation_to_select_the_optimum_rank_for_a_reduced-rank_approximation_to_multivariate_data_R_function_for_Gabriel_method/data/666d0c3485a4ee7261c58e15/2024GabrielFunction.R",
+    "file": "experiments/01_reproduction/reference/author_code/2024GabrielFunction.R",
+    "sha256": "3cfd89889145315fbcbd154057b6dbc76c18b5cbc99dae4798bf2ee5feb1a714",
+    "bytes": 7793,
+    "acquisition": "ResearchGate text/plain via web extraction; line labels removed, LF normalized; not a byte-for-byte raw HTTP download",
+    "accessed": "2026-11-06"
+  },
+  {
+    "method": "GabrielRidge",
+    "publication_url": "https://www.researchgate.net/publication/381432384",
+    "download_url": "https://www.researchgate.net/profile/Sergio-Arciniegas-Alarcon/publication/381432384_Cross-validation_to_select_the_optimum_rank_for_a_reduced-rank_approximation_to_multivariate_data_R_function_for_GabrielRidge_method/data/666d0c34de777205a32fc03e/2024GabrielRidgeFunction.R",
+    "file": "experiments/01_reproduction/reference/author_code/2024GabrielRidgeFunction.R",
+    "sha256": "da5fa71a7327c262f9a7eefdbfd7ea86de06c0655d324c0f31826d50e73e0c59",
+    "bytes": 8097,
+    "acquisition": "ResearchGate text/plain via web extraction; line labels removed, LF normalized; not a byte-for-byte raw HTTP download",
+    "accessed": "2026-11-06"
+  }
+]

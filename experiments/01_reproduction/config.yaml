@@ -1,0 +1,22 @@
+name: paper_2024_author
+stage: reproduction
+generator: lrsim
+seed: 20261106
+repetitions: 100
+snrs: [4.0, 2.0, 0.5]
+noises: [gaussian]
+scenarios:
+  - {n: 100, p: 10, rank: 2}
+  - {n: 100, p: 10, rank: 5}
+  - {n: 30, p: 100, rank: 10}
+  - {n: 30, p: 100, rank: 20}
+methods: [gabriel, gabriel_regularised]
+preprocessing: author_scale
+shrinkage: author2024
+w_convention: author2024
+threshold: 0.9
+max_rank: null
+rtol: null
+validation_status: author_source_verified
+shared_svd: true
+solver: gram

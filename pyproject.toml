@@ -1,17 +1,43 @@
 [project]
 name = "hdda-rank-selection"
-version = "0.1.0"
-description = "HDDA research on PCA component selection under different noise structures"
+version = "0.2.0"
+description = "Reproducible investigation of Gabriel CV rank selection"
 readme = "README.md"
-authors = [
-    { name = "Rodion Chikibaev", email = "r.chikibaev@innopolis.university" }
+authors = [{name = "Rodion Chikibaev", email = "r.chikibaev@innopolis.university"}]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.4",
+    "scipy>=1.18.1",
+    "pandas>=3.1.1",
+    "matplotlib>=3.11.2",
+    "pyyaml>=6.0.3",
+    "threadpoolctl>=3.8.0",
 ]
-requires-python = ">=3.13"
-dependencies = []
+
+[dependency-groups]
+notebooks = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.5",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+]
 
 [project.scripts]
-hdda-rank-selection = "hdda_rank_selection:main"
+gabriel-rank = "gabriel_rank.cli:main"
+hdda-rank-selection = "gabriel_rank.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.12.19,<0.13.0"]
+requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+default-groups = ["notebooks"]
+
+[tool.uv.build-backend]
+module-name = ["gabriel_rank"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

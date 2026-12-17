@@ -1,0 +1,11 @@
+{
+  "repetitions_per_condition": 100,
+  "matrices": 1200,
+  "method_rows": 2400,
+  "raw_sha256": "2206afa75e6df7bf8319fc029921080f59b91058436665b50074e91fe67f4cb9",
+  "status": "intermediate_review_completed",
+  "findings": "High-SNR mean ranks within 0.04 of the rounded paper means; regularised rank-5 SNR=2 mean 4.89 versus published 4.9. No computation failures.",
+  "limitations": "Low-SNR rank-20 means are zero versus rounded published 0.1; no rare high-rank events observed in 100 draws. Zero empirical SE cannot bound those unobserved tails. Full 1000-repeat reproduction remains unperformed.",
+  "comparison": "experiments/01_reproduction/reference/gaussian_100_comparison.csv",
+  "historical_run_id": "20261106T095609Z-paper_2024_author-315391aa"
+}

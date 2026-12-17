@@ -1,0 +1,116 @@
+{
+  "run_id": "20261217T172142Z-paper_2024_author-dbac8c0d",
+  "execution": {
+    "requested_repetitions": 100,
+    "requested_matrices": 1200,
+    "saved_method_rows": 2400,
+    "workers": 6,
+    "elapsed_this_invocation": 39.54868213800364,
+    "failed_method_rows": 0
+  },
+  "manifest": {
+    "config": {
+      "name": "paper_2024_author",
+      "stage": "reproduction",
+      "generator": "lrsim",
+      "seed": 20261106,
+      "repetitions": 100,
+      "snrs": [
+        4.0,
+        2.0,
+        0.5
+      ],
+      "noises": [
+        "gaussian"
+      ],
+      "scenarios": [
+        {
+          "n": 100,
+          "p": 10,
+          "rank": 2
+        },
+        {
+          "n": 100,
+          "p": 10,
+          "rank": 5
+        },
+        {
+          "n": 30,
+          "p": 100,
+          "rank": 10
+        },
+        {
+          "n": 30,
+          "p": 100,
+          "rank": 20
+        }
+      ],
+      "methods": [
+        "gabriel",
+        "gabriel_regularised"
+      ],
+      "preprocessing": "author_scale",
+      "shrinkage": "author2024",
+      "w_convention": "author2024",
+      "threshold": 0.9,
+      "max_rank": null,
+      "rtol": null,
+      "validation_status": "author_source_verified",
+      "shared_svd": true,
+      "solver": "gram"
+    },
+    "config_sha256": "723fb2a9d1ca578d6968f3d01ac9ac9787f0f502be96a445b157eed9ebbdfca1",
+    "source_hashes": {
+      "__init__.py": "4072411a4db6103d8c360ea0236f6cded0849918022d2c5d2ec8b52c63cc6939",
+      "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+      "analysis/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "analysis/metrics.py": "a2e05d439ef303c8fd35bd39dd988c6a521618af60fbcda4bf697c03ca80b735",
+      "analysis/report.py": "a691bc686ef3c75eb684e71669f75062c71667d8f3f00b05e019051d6532bc26",
+      "analysis/snr_sweep.py": "bb89b4e6dc49bf6d9f869142bfe35632b915ad6719ce5836a0f60c65d06e8ed1",
+      "cli.py": "fd16b6749188fb559183b8f0053a54c4ef2f62e635a9e81d18b58cbb13d028a5",
+      "data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/real.py": "f6344c8760ff2e72bcceb86a149b4fc476a14b584503572323be8c444b7de4d3",
+      "data/synthetic.py": "8925afc13b50ddf1e737645bc82d3d4b6b0c097826082d5d0b636e60ace91612",
+      "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "experiments/config.py": "c2610096313f05aaba0120602fe23fe2ddceeb3c713874badb072170a2e0e220",
+      "experiments/real.py": "3fc2560f61e9c2bcc3f86c31bede10fb885280fce0cb2e057f4660c41231f471",
+      "experiments/runner.py": "2af4e8fc05a184ada1c0b6e47e26a22de78077165c49b65e5f891782848aa9f9",
+      "methods/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods/author2024.py": "f7dfe54dd7c5054dd02dfb09973d18fb93b7a21461e856bd4178ec3e0a0e9797",
+      "methods/gabriel.py": "28fdf101a3a2a3f88c626bd247d5b2efd321ae26c95718e81fa5d726e34ede00",
+      "methods/wmax.py": "e4928d7c2f4b640328c52bdd4a8fe9051130fafbca761a81888d614ea5da9063",
+      "validation.py": "6957a4f41e4edfdfa0d9247202aa7207a5c93124b6d464f76d86111cb9a25750"
+    },
+    "git_commit": "c568e3c9424fa495d0cfa43156b0bd3d81a09b19",
+    "git_dirty": true,
+    "python": "3.13.12 (main, Mar 24 2026, 22:49:35) [Clang 22.1.1 ]",
+    "platform": "Linux-7.3.8-arch1-1-x86_64-with-glibc2.44",
+    "dependencies": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "matplotlib": "3.11.2",
+      "PyYAML": "6.0.3",
+      "threadpoolctl": "3.8.0",
+      "hdda-rank-selection": "0.2.0"
+    },
+    "validation_gate": {
+      "paper_protocol_verified": true,
+      "reference_parity": true,
+      "gaussian_reproduction_reviewed": true,
+      "reason": "Gram solver checked on all R fixtures. Historical Gaussian review used direct SVD.",
+      "reference_fixture": "experiments/01_reproduction/reference/author2024.json",
+      "fixture_sha256": "81ce7d7c2277185842b0679348ea74ac0f36b01ccb8b3f675ef69e812be5485f",
+      "reference_comparison": "experiments/01_reproduction/reference/author_parity.json",
+      "implementation_sha256": {
+        "src/gabriel_rank/methods/author2024.py": "f7dfe54dd7c5054dd02dfb09973d18fb93b7a21461e856bd4178ec3e0a0e9797",
+        "src/gabriel_rank/methods/wmax.py": "e4928d7c2f4b640328c52bdd4a8fe9051130fafbca761a81888d614ea5da9063",
+        "src/gabriel_rank/methods/gabriel.py": "28fdf101a3a2a3f88c626bd247d5b2efd321ae26c95718e81fa5d726e34ede00"
+      },
+      "gaussian_review": "experiments/01_reproduction/reference/gaussian_review.json"
+    },
+    "validation_status": "author_code_validated",
+    "timing": "Joint predictor time with shared decomposition, repeated on both method rows; not a standalone method timing",
+    "started_utc": "2026-12-17T17:21:42.982880+00:00"
+  }
+}

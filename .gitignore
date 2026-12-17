@@ -7,6 +7,6 @@ __pycache__/
 .pytest_cache/
 build/
 dist/
-experiments/*/data/*.zip
-experiments/*/data/*.npz
 experiments/*/results/runs/
+
+/submission/
